@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { useLocalization } from '../hooks/useLocalization';
 import type { Language } from '../types';
+import Logo from './Logo';
 
 const Header: React.FC = () => {
   const { language, setLanguage, t } = useLocalization();
@@ -31,13 +32,14 @@ const Header: React.FC = () => {
     <header className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white/95 shadow-md backdrop-blur-sm' : 'bg-transparent'}`}>
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
-          <div className="text-2xl font-bold text-brand-blue cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            HK Loan <span className="text-brand-secondary">Compare</span>
+          <div className="cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+            <Logo />
           </div>
           <nav className="hidden md:flex items-center space-x-6">
             <a onClick={() => scrollToSection('how-it-works')} className="text-gray-600 hover:text-brand-blue cursor-pointer transition-colors">{t('nav_how_it_works')}</a>
             <a onClick={() => scrollToSection('calculator')} className="text-gray-600 hover:text-brand-blue cursor-pointer transition-colors">{t('nav_calculator')}</a>
             <a onClick={() => scrollToSection('why-us')} className="text-gray-600 hover:text-brand-blue cursor-pointer transition-colors">{t('nav_why_us')}</a>
+            <a onClick={() => scrollToSection('application-form')} className="text-gray-600 hover:text-brand-blue cursor-pointer transition-colors">{t('nav_apply_now')}</a>
             <a onClick={() => scrollToSection('faq')} className="text-gray-600 hover:text-brand-blue cursor-pointer transition-colors">{t('nav_faq')}</a>
           </nav>
           <div className="flex items-center space-x-4">

@@ -6,6 +6,7 @@ import Hero from './components/Hero';
 import HowItWorks from './components/HowItWorks';
 import LoanCalculator from './components/LoanCalculator';
 import WhyChooseUs from './components/WhyChooseUs';
+import ApplicationForm from './components/ApplicationForm';
 import FeaturedPartners from './components/FeaturedPartners';
 import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
@@ -21,6 +22,7 @@ const App: React.FC = () => {
           <HowItWorks />
           <LoanCalculator />
           <WhyChooseUs />
+          <ApplicationForm />
           <FeaturedPartners />
           <Testimonials />
           <FAQ />

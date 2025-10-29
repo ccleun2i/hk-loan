@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
             <div className="container mx-auto px-6 py-12">
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div>
-                        <h3 className="text-xl font-bold mb-4">HK Loan Compare</h3>
+                        <h3 className="text-xl font-bold mb-4">Creswift</h3>
                         <p className="text-gray-300 max-w-xs">{t('footer_disclaimer')}</p>
                     </div>
                     <div>
